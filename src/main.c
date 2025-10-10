@@ -30,6 +30,7 @@ int main(int argc, char **argv) {
 	
 	if (argc < 2) {
 		fputs("Usage: ./subl_patch <path_to_sublime>\n", stderr);
+		exit(-1);
 	}
 	
 	if ((fp = fopen(argv[1], "rb+")) == NULL) {
